@@ -332,19 +332,22 @@ async function main() {
       const xml = await fetchText(`https://www.youtube.com/feeds/videos.xml?channel_id=${channelId}`);
       channelVideos = parseYoutubeEntries(xml, 20, channelUrl);
       latestVideo = channelVideos[0] || null;
-    } catch {
+    } catch (error) {
+      if (process.env.MYPAGE_STRICT_REFRESH) throw error;
       latestVideo = null;
       channelVideos = [];
     }
   }
 
+  if (process.env.MYPAGE_STRICT_REFRESH && !channelVideos.length) throw new Error("Empty main YouTube feed");
   const playlistMeta = readJsonIfExists(KURONEKO_PLAYLIST_META_PATH, null);
   const kuronekoPlaylist = normalizeKuronekoPlaylist(playlistMeta) || prevMedia.playlist_kuroneko || null;
   const kuronekoIds = new Set((kuronekoPlaylist?.videos || []).map((v) => v.video_id).filter(Boolean));
   const channelMetaVideos = normalizeChannelMeta(readJsonIfExists(CHANNEL_META_PATH, null), channelUrl);
   channelVideos = uniqueByVideoId([
     ...channelVideos,
-    ...channelMetaVideos
+    ...channelMetaVideos,
+    ...(prevMedia.channel_videos_ja || []).filter((video) => video.channel_url === channelUrl)
   ]).filter((v) => !kuronekoIds.has(v.video_id));
   latestVideo = channelVideos[0] || null;
 
@@ -353,14 +356,17 @@ async function main() {
     try {
       const xml = await fetchText(`https://www.youtube.com/feeds/videos.xml?channel_id=${studioChannelId}`);
       studioVideos = parseYoutubeEntries(xml, 30, studioChannelUrl);
-    } catch {
+    } catch (error) {
+      if (process.env.MYPAGE_STRICT_REFRESH) throw error;
       studioVideos = [];
     }
   }
+  if (process.env.MYPAGE_STRICT_REFRESH && !studioVideos.length) throw new Error("Empty studio YouTube feed");
   const studioMetaVideos = normalizeChannelMeta(readJsonIfExists(STUDIO_CHANNEL_META_PATH, null), studioChannelUrl);
   studioVideos = uniqueByVideoId([
     ...studioVideos,
-    ...studioMetaVideos
+    ...studioMetaVideos,
+    ...[...(prevMedia.channel_videos_ja || []), ...(prevMedia.channel_videos_en || [])].filter((video) => video.channel_url === studioChannelUrl)
   ]);
 
   const studioPodcastJa = studioVideos.filter((video) => {
@@ -387,10 +393,10 @@ async function main() {
 
   for (const item of targets) {
     const ogp = await fetchArticleOgp(item.url);
-    item.thumbnail_url = ogp.og_image;
-    item.og_title = ogp.og_title;
-    item.og_description = ogp.og_description;
-    item.og_url = ogp.og_url;
+    item.thumbnail_url = ogp.og_image || item.thumbnail_url || null;
+    item.og_title = ogp.og_title || item.og_title || null;
+    item.og_description = ogp.og_description || item.og_description || null;
+    item.og_url = ogp.og_url || item.og_url || null;
   }
 
   writeJson(ARTICLES_PATH, { items });

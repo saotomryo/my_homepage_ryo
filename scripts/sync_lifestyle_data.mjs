@@ -462,9 +462,11 @@ async function main() {
   let noteRssItems = [];
   try {
     noteRssItems = parseNoteRss(await fetchText(NOTE_RSS_URL));
-  } catch {
+  } catch (error) {
+    if (process.env.MYPAGE_STRICT_REFRESH) throw error;
     noteRssItems = [];
   }
+  if (process.env.MYPAGE_STRICT_REFRESH && !noteRssItems.length) throw new Error("Empty note RSS");
   const retainedArticles = mergeCatalogWithNoteRss(prevArticles, rawArticles.items);
   const mergedArticles = mergeCatalogWithNoteRss(retainedArticles, noteRssItems);
   const articles = mergeArticleMetadata(mergedArticles, prevArticles);
