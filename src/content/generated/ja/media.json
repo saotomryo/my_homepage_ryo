@@ -6,39 +6,50 @@
   ],
   "youtube_studio_channel_url": "https://www.youtube.com/channel/UCovpiwy8xN_PRtZRE77Cigw",
   "latest_video": {
-    "title": "ひらめきのトビラ #roblox #教育",
-    "video_id": "Wi3HEIBKRNE",
-    "watch_url": "https://www.youtube.com/watch?v=Wi3HEIBKRNE",
-    "embed_url": "https://www.youtube.com/embed/Wi3HEIBKRNE",
-    "thumbnail_url": "https://i.ytimg.com/vi/Wi3HEIBKRNE/hqdefault.jpg",
-    "published_at": "2026-12-06T06:43:54+00:00",
-    "description": "子どもから大人まで、遊びながら学べる「ひらめきのトビラ」。\n小学生向けのやさしい問題から、大人も考える難問まで。\n算数・数学、漢字、英単語のクイズとアスレチックに挑戦しよう！\n\nゲーム：https://www.roblox.com/games/125182986394809/\nスマホ・タブレットは横画面がおすすめです。\n\n※16歳未満の利用は、Robloxの提供状況・保護者設定によります。\n最新の利用可否はゲームページでご確認ください。\n(2026/12/6現在では16歳未満の利用はできません。)\n\nゲーム内BGM：Happy Adventure / Courtesy of APM Music, via Roblox.",
+    "title": "GPT-6.3 Astra × Unitree G1-D｜5指ロボットハンドがピンセットと箸で豆つかみに挑戦【Physical AI】",
+    "video_id": "Ihu1EDJUYHI",
+    "watch_url": "https://www.youtube.com/watch?v=Ihu1EDJUYHI",
+    "embed_url": "https://www.youtube.com/embed/Ihu1EDJUYHI",
+    "thumbnail_url": "https://i.ytimg.com/vi/Ihu1EDJUYHI/hqdefault.jpg",
+    "published_at": "2026-12-17T00:48:41+00:00",
+    "description": "5指ロボットハンドを使って、ピンセットと箸で豆をつまみ、別の皿に移すシミュレーションを作成しました。\n\nGPT-6.3 Astraによる画像認識・作業判断と、Pythonによるロボットの動作制御を組み合わせた、Physical AIの実証実験です。\n\n今回は、約10mmの豆を対象に、異なる配置や道具を使用して合計10粒の移送に挑戦しました。\n\n■ デモ内容\n\n00:00　オープニング\n00:06　ピンセットによる豆つかみ（3粒）\n00:37　ピンセットによる豆つかみ（4粒）\n01:19　箸による豆つかみ（3粒）\n01:46　実験結果\n\n■ 使用したロボットモデル・開発環境\n\n・ロボット：Unitree G1-D\n・5指ロボットハンド：Revo2\n・物理シミュレーター：MuJoCo\n・上位AI：GPT-6.3 Astra（Codex）\n・下位制御：Python、逆運動学、関節制御\n\n公開されているロボットモデルをベースに、5指ハンドを組み合わせたシミュレーション環境を構築しています。\n\n■ AIによる制御方法\n\n今回は、VLA（Vision-Language-Action）に相当する上位の判断機能をGPT-6.3 Astraに担当させ、具体的なロボットの動作をPythonで制御する構成を採用しました。\n1. カメラ画像を取得\n2. 画像処理によって豆の候補を抽出\n3. Astraが画像から次につまむ豆を選択\n4. Pythonが腕の軌道と指の動作を計算\n5. 豆をつまんで移送\n6. 最新の画像から次の対象や作業完了を判断\nAIは豆を1粒移送するごとに呼び出しており、動作中の細かな関節制御はプログラム側で行っています。\n\n■ ロボット独自の箸の持ち方\n\n今回の実験では、人間とはかなり異なる箸の持ち方を採用しています。\n\n片方の箸を手のひらと中指・薬指・小指側で支え、もう片方の箸を親指と人差し指で操作することで、箸先を開閉します。\n\nロボットハンドの関節構造や可動範囲を考慮し、安定して豆をつまめる持ち方を探索しました。\n\n2本の箸はそれぞれ独立した物理オブジェクトとしてモデル化しており、手や豆に固定せず、摩擦や接触力によって保持しています。\n\n繰り返し操作することで箸が手の中で少しずつずれる現象も発生するため、動作に補正を加えています。\n\n■ シミュレーションについて\n\n本動画は物理シミュレーションによる実験映像です。\n\n・ピンセットと箸はあらかじめ手に持たせた状態から開始\n・カメラ位置や作業領域は事前に校正\n・箸による実験は既知の3か所に豆を配置\n・AIの推論待ち時間は動画から省略\n・実機での動作は未検証\n\n今後は、実機に近いカメラ環境での三次元位置推定、視覚情報による動作補正、把持失敗の自動検知、AIによる復旧判断などにも取り組みたいと考えています。\n\n#PhysicalAI #フィジカルAI #ロボット #Unitree #G1D #Revo2 #GPT #Codex #MuJoCo #VLA #ロボットハンド #ヒューマノイド #生成AI",
     "channel_url": "https://www.youtube.com/channel/UCoTf7wmTw8tvQ2Bl0qoXp1w",
-    "category_key": "hobby"
+    "category_key": "robotics"
   },
   "latest_video_ja": {
-    "title": "ひらめきのトビラ #roblox #教育",
-    "video_id": "Wi3HEIBKRNE",
-    "watch_url": "https://www.youtube.com/watch?v=Wi3HEIBKRNE",
-    "embed_url": "https://www.youtube.com/embed/Wi3HEIBKRNE",
-    "thumbnail_url": "https://i.ytimg.com/vi/Wi3HEIBKRNE/hqdefault.jpg",
-    "published_at": "2026-12-06T06:43:54+00:00",
-    "description": "子どもから大人まで、遊びながら学べる「ひらめきのトビラ」。\n小学生向けのやさしい問題から、大人も考える難問まで。\n算数・数学、漢字、英単語のクイズとアスレチックに挑戦しよう！\n\nゲーム：https://www.roblox.com/games/125182986394809/\nスマホ・タブレットは横画面がおすすめです。\n\n※16歳未満の利用は、Robloxの提供状況・保護者設定によります。\n最新の利用可否はゲームページでご確認ください。\n(2026/12/6現在では16歳未満の利用はできません。)\n\nゲーム内BGM：Happy Adventure / Courtesy of APM Music, via Roblox.",
+    "title": "GPT-6.3 Astra × Unitree G1-D｜5指ロボットハンドがピンセットと箸で豆つかみに挑戦【Physical AI】",
+    "video_id": "Ihu1EDJUYHI",
+    "watch_url": "https://www.youtube.com/watch?v=Ihu1EDJUYHI",
+    "embed_url": "https://www.youtube.com/embed/Ihu1EDJUYHI",
+    "thumbnail_url": "https://i.ytimg.com/vi/Ihu1EDJUYHI/hqdefault.jpg",
+    "published_at": "2026-12-17T00:48:41+00:00",
+    "description": "5指ロボットハンドを使って、ピンセットと箸で豆をつまみ、別の皿に移すシミュレーションを作成しました。\n\nGPT-6.3 Astraによる画像認識・作業判断と、Pythonによるロボットの動作制御を組み合わせた、Physical AIの実証実験です。\n\n今回は、約10mmの豆を対象に、異なる配置や道具を使用して合計10粒の移送に挑戦しました。\n\n■ デモ内容\n\n00:00　オープニング\n00:06　ピンセットによる豆つかみ（3粒）\n00:37　ピンセットによる豆つかみ（4粒）\n01:19　箸による豆つかみ（3粒）\n01:46　実験結果\n\n■ 使用したロボットモデル・開発環境\n\n・ロボット：Unitree G1-D\n・5指ロボットハンド：Revo2\n・物理シミュレーター：MuJoCo\n・上位AI：GPT-6.3 Astra（Codex）\n・下位制御：Python、逆運動学、関節制御\n\n公開されているロボットモデルをベースに、5指ハンドを組み合わせたシミュレーション環境を構築しています。\n\n■ AIによる制御方法\n\n今回は、VLA（Vision-Language-Action）に相当する上位の判断機能をGPT-6.3 Astraに担当させ、具体的なロボットの動作をPythonで制御する構成を採用しました。\n1. カメラ画像を取得\n2. 画像処理によって豆の候補を抽出\n3. Astraが画像から次につまむ豆を選択\n4. Pythonが腕の軌道と指の動作を計算\n5. 豆をつまんで移送\n6. 最新の画像から次の対象や作業完了を判断\nAIは豆を1粒移送するごとに呼び出しており、動作中の細かな関節制御はプログラム側で行っています。\n\n■ ロボット独自の箸の持ち方\n\n今回の実験では、人間とはかなり異なる箸の持ち方を採用しています。\n\n片方の箸を手のひらと中指・薬指・小指側で支え、もう片方の箸を親指と人差し指で操作することで、箸先を開閉します。\n\nロボットハンドの関節構造や可動範囲を考慮し、安定して豆をつまめる持ち方を探索しました。\n\n2本の箸はそれぞれ独立した物理オブジェクトとしてモデル化しており、手や豆に固定せず、摩擦や接触力によって保持しています。\n\n繰り返し操作することで箸が手の中で少しずつずれる現象も発生するため、動作に補正を加えています。\n\n■ シミュレーションについて\n\n本動画は物理シミュレーションによる実験映像です。\n\n・ピンセットと箸はあらかじめ手に持たせた状態から開始\n・カメラ位置や作業領域は事前に校正\n・箸による実験は既知の3か所に豆を配置\n・AIの推論待ち時間は動画から省略\n・実機での動作は未検証\n\n今後は、実機に近いカメラ環境での三次元位置推定、視覚情報による動作補正、把持失敗の自動検知、AIによる復旧判断などにも取り組みたいと考えています。\n\n#PhysicalAI #フィジカルAI #ロボット #Unitree #G1D #Revo2 #GPT #Codex #MuJoCo #VLA #ロボットハンド #ヒューマノイド #生成AI",
     "channel_url": "https://www.youtube.com/channel/UCoTf7wmTw8tvQ2Bl0qoXp1w",
-    "category_key": "hobby"
+    "category_key": "robotics"
   },
   "latest_video_en": {
-    "title": "ひらめきのトビラ #roblox #教育",
-    "video_id": "Wi3HEIBKRNE",
-    "watch_url": "https://www.youtube.com/watch?v=Wi3HEIBKRNE",
-    "embed_url": "https://www.youtube.com/embed/Wi3HEIBKRNE",
-    "thumbnail_url": "https://i.ytimg.com/vi/Wi3HEIBKRNE/hqdefault.jpg",
-    "published_at": "2026-12-06T06:43:54+00:00",
-    "description": "子どもから大人まで、遊びながら学べる「ひらめきのトビラ」。\n小学生向けのやさしい問題から、大人も考える難問まで。\n算数・数学、漢字、英単語のクイズとアスレチックに挑戦しよう！\n\nゲーム：https://www.roblox.com/games/125182986394809/\nスマホ・タブレットは横画面がおすすめです。\n\n※16歳未満の利用は、Robloxの提供状況・保護者設定によります。\n最新の利用可否はゲームページでご確認ください。\n(2026/12/6現在では16歳未満の利用はできません。)\n\nゲーム内BGM：Happy Adventure / Courtesy of APM Music, via Roblox.",
+    "title": "GPT-6.3 Astra × Unitree G1-D｜5指ロボットハンドがピンセットと箸で豆つかみに挑戦【Physical AI】",
+    "video_id": "Ihu1EDJUYHI",
+    "watch_url": "https://www.youtube.com/watch?v=Ihu1EDJUYHI",
+    "embed_url": "https://www.youtube.com/embed/Ihu1EDJUYHI",
+    "thumbnail_url": "https://i.ytimg.com/vi/Ihu1EDJUYHI/hqdefault.jpg",
+    "published_at": "2026-12-17T00:48:41+00:00",
+    "description": "5指ロボットハンドを使って、ピンセットと箸で豆をつまみ、別の皿に移すシミュレーションを作成しました。\n\nGPT-6.3 Astraによる画像認識・作業判断と、Pythonによるロボットの動作制御を組み合わせた、Physical AIの実証実験です。\n\n今回は、約10mmの豆を対象に、異なる配置や道具を使用して合計10粒の移送に挑戦しました。\n\n■ デモ内容\n\n00:00　オープニング\n00:06　ピンセットによる豆つかみ（3粒）\n00:37　ピンセットによる豆つかみ（4粒）\n01:19　箸による豆つかみ（3粒）\n01:46　実験結果\n\n■ 使用したロボットモデル・開発環境\n\n・ロボット：Unitree G1-D\n・5指ロボットハンド：Revo2\n・物理シミュレーター：MuJoCo\n・上位AI：GPT-6.3 Astra（Codex）\n・下位制御：Python、逆運動学、関節制御\n\n公開されているロボットモデルをベースに、5指ハンドを組み合わせたシミュレーション環境を構築しています。\n\n■ AIによる制御方法\n\n今回は、VLA（Vision-Language-Action）に相当する上位の判断機能をGPT-6.3 Astraに担当させ、具体的なロボットの動作をPythonで制御する構成を採用しました。\n1. カメラ画像を取得\n2. 画像処理によって豆の候補を抽出\n3. Astraが画像から次につまむ豆を選択\n4. Pythonが腕の軌道と指の動作を計算\n5. 豆をつまんで移送\n6. 最新の画像から次の対象や作業完了を判断\nAIは豆を1粒移送するごとに呼び出しており、動作中の細かな関節制御はプログラム側で行っています。\n\n■ ロボット独自の箸の持ち方\n\n今回の実験では、人間とはかなり異なる箸の持ち方を採用しています。\n\n片方の箸を手のひらと中指・薬指・小指側で支え、もう片方の箸を親指と人差し指で操作することで、箸先を開閉します。\n\nロボットハンドの関節構造や可動範囲を考慮し、安定して豆をつまめる持ち方を探索しました。\n\n2本の箸はそれぞれ独立した物理オブジェクトとしてモデル化しており、手や豆に固定せず、摩擦や接触力によって保持しています。\n\n繰り返し操作することで箸が手の中で少しずつずれる現象も発生するため、動作に補正を加えています。\n\n■ シミュレーションについて\n\n本動画は物理シミュレーションによる実験映像です。\n\n・ピンセットと箸はあらかじめ手に持たせた状態から開始\n・カメラ位置や作業領域は事前に校正\n・箸による実験は既知の3か所に豆を配置\n・AIの推論待ち時間は動画から省略\n・実機での動作は未検証\n\n今後は、実機に近いカメラ環境での三次元位置推定、視覚情報による動作補正、把持失敗の自動検知、AIによる復旧判断などにも取り組みたいと考えています。\n\n#PhysicalAI #フィジカルAI #ロボット #Unitree #G1D #Revo2 #GPT #Codex #MuJoCo #VLA #ロボットハンド #ヒューマノイド #生成AI",
     "channel_url": "https://www.youtube.com/channel/UCoTf7wmTw8tvQ2Bl0qoXp1w",
-    "category_key": "hobby"
+    "category_key": "robotics"
   },
   "channel_videos": [
+    {
+      "title": "GPT-6.3 Astra × Unitree G1-D｜5指ロボットハンドがピンセットと箸で豆つかみに挑戦【Physical AI】",
+      "video_id": "Ihu1EDJUYHI",
+      "watch_url": "https://www.youtube.com/watch?v=Ihu1EDJUYHI",
+      "embed_url": "https://www.youtube.com/embed/Ihu1EDJUYHI",
+      "thumbnail_url": "https://i.ytimg.com/vi/Ihu1EDJUYHI/hqdefault.jpg",
+      "published_at": "2026-12-17T00:48:41+00:00",
+      "description": "5指ロボットハンドを使って、ピンセットと箸で豆をつまみ、別の皿に移すシミュレーションを作成しました。\n\nGPT-6.3 Astraによる画像認識・作業判断と、Pythonによるロボットの動作制御を組み合わせた、Physical AIの実証実験です。\n\n今回は、約10mmの豆を対象に、異なる配置や道具を使用して合計10粒の移送に挑戦しました。\n\n■ デモ内容\n\n00:00　オープニング\n00:06　ピンセットによる豆つかみ（3粒）\n00:37　ピンセットによる豆つかみ（4粒）\n01:19　箸による豆つかみ（3粒）\n01:46　実験結果\n\n■ 使用したロボットモデル・開発環境\n\n・ロボット：Unitree G1-D\n・5指ロボットハンド：Revo2\n・物理シミュレーター：MuJoCo\n・上位AI：GPT-6.3 Astra（Codex）\n・下位制御：Python、逆運動学、関節制御\n\n公開されているロボットモデルをベースに、5指ハンドを組み合わせたシミュレーション環境を構築しています。\n\n■ AIによる制御方法\n\n今回は、VLA（Vision-Language-Action）に相当する上位の判断機能をGPT-6.3 Astraに担当させ、具体的なロボットの動作をPythonで制御する構成を採用しました。\n1. カメラ画像を取得\n2. 画像処理によって豆の候補を抽出\n3. Astraが画像から次につまむ豆を選択\n4. Pythonが腕の軌道と指の動作を計算\n5. 豆をつまんで移送\n6. 最新の画像から次の対象や作業完了を判断\nAIは豆を1粒移送するごとに呼び出しており、動作中の細かな関節制御はプログラム側で行っています。\n\n■ ロボット独自の箸の持ち方\n\n今回の実験では、人間とはかなり異なる箸の持ち方を採用しています。\n\n片方の箸を手のひらと中指・薬指・小指側で支え、もう片方の箸を親指と人差し指で操作することで、箸先を開閉します。\n\nロボットハンドの関節構造や可動範囲を考慮し、安定して豆をつまめる持ち方を探索しました。\n\n2本の箸はそれぞれ独立した物理オブジェクトとしてモデル化しており、手や豆に固定せず、摩擦や接触力によって保持しています。\n\n繰り返し操作することで箸が手の中で少しずつずれる現象も発生するため、動作に補正を加えています。\n\n■ シミュレーションについて\n\n本動画は物理シミュレーションによる実験映像です。\n\n・ピンセットと箸はあらかじめ手に持たせた状態から開始\n・カメラ位置や作業領域は事前に校正\n・箸による実験は既知の3か所に豆を配置\n・AIの推論待ち時間は動画から省略\n・実機での動作は未検証\n\n今後は、実機に近いカメラ環境での三次元位置推定、視覚情報による動作補正、把持失敗の自動検知、AIによる復旧判断などにも取り組みたいと考えています。\n\n#PhysicalAI #フィジカルAI #ロボット #Unitree #G1D #Revo2 #GPT #Codex #MuJoCo #VLA #ロボットハンド #ヒューマノイド #生成AI",
+      "channel_url": "https://www.youtube.com/channel/UCoTf7wmTw8tvQ2Bl0qoXp1w",
+      "category_key": "robotics"
+    },
     {
       "title": "ひらめきのトビラ #roblox #教育",
       "video_id": "Wi3HEIBKRNE",
@@ -408,6 +419,17 @@
   ],
   "channel_videos_ja": [
     {
+      "title": "GPT-6.3 Astra × Unitree G1-D｜5指ロボットハンドがピンセットと箸で豆つかみに挑戦【Physical AI】",
+      "video_id": "Ihu1EDJUYHI",
+      "watch_url": "https://www.youtube.com/watch?v=Ihu1EDJUYHI",
+      "embed_url": "https://www.youtube.com/embed/Ihu1EDJUYHI",
+      "thumbnail_url": "https://i.ytimg.com/vi/Ihu1EDJUYHI/hqdefault.jpg",
+      "published_at": "2026-12-17T00:48:41+00:00",
+      "description": "5指ロボットハンドを使って、ピンセットと箸で豆をつまみ、別の皿に移すシミュレーションを作成しました。\n\nGPT-6.3 Astraによる画像認識・作業判断と、Pythonによるロボットの動作制御を組み合わせた、Physical AIの実証実験です。\n\n今回は、約10mmの豆を対象に、異なる配置や道具を使用して合計10粒の移送に挑戦しました。\n\n■ デモ内容\n\n00:00　オープニング\n00:06　ピンセットによる豆つかみ（3粒）\n00:37　ピンセットによる豆つかみ（4粒）\n01:19　箸による豆つかみ（3粒）\n01:46　実験結果\n\n■ 使用したロボットモデル・開発環境\n\n・ロボット：Unitree G1-D\n・5指ロボットハンド：Revo2\n・物理シミュレーター：MuJoCo\n・上位AI：GPT-6.3 Astra（Codex）\n・下位制御：Python、逆運動学、関節制御\n\n公開されているロボットモデルをベースに、5指ハンドを組み合わせたシミュレーション環境を構築しています。\n\n■ AIによる制御方法\n\n今回は、VLA（Vision-Language-Action）に相当する上位の判断機能をGPT-6.3 Astraに担当させ、具体的なロボットの動作をPythonで制御する構成を採用しました。\n1. カメラ画像を取得\n2. 画像処理によって豆の候補を抽出\n3. Astraが画像から次につまむ豆を選択\n4. Pythonが腕の軌道と指の動作を計算\n5. 豆をつまんで移送\n6. 最新の画像から次の対象や作業完了を判断\nAIは豆を1粒移送するごとに呼び出しており、動作中の細かな関節制御はプログラム側で行っています。\n\n■ ロボット独自の箸の持ち方\n\n今回の実験では、人間とはかなり異なる箸の持ち方を採用しています。\n\n片方の箸を手のひらと中指・薬指・小指側で支え、もう片方の箸を親指と人差し指で操作することで、箸先を開閉します。\n\nロボットハンドの関節構造や可動範囲を考慮し、安定して豆をつまめる持ち方を探索しました。\n\n2本の箸はそれぞれ独立した物理オブジェクトとしてモデル化しており、手や豆に固定せず、摩擦や接触力によって保持しています。\n\n繰り返し操作することで箸が手の中で少しずつずれる現象も発生するため、動作に補正を加えています。\n\n■ シミュレーションについて\n\n本動画は物理シミュレーションによる実験映像です。\n\n・ピンセットと箸はあらかじめ手に持たせた状態から開始\n・カメラ位置や作業領域は事前に校正\n・箸による実験は既知の3か所に豆を配置\n・AIの推論待ち時間は動画から省略\n・実機での動作は未検証\n\n今後は、実機に近いカメラ環境での三次元位置推定、視覚情報による動作補正、把持失敗の自動検知、AIによる復旧判断などにも取り組みたいと考えています。\n\n#PhysicalAI #フィジカルAI #ロボット #Unitree #G1D #Revo2 #GPT #Codex #MuJoCo #VLA #ロボットハンド #ヒューマノイド #生成AI",
+      "channel_url": "https://www.youtube.com/channel/UCoTf7wmTw8tvQ2Bl0qoXp1w",
+      "category_key": "robotics"
+    },
+    {
       "title": "ひらめきのトビラ #roblox #教育",
       "video_id": "Wi3HEIBKRNE",
       "watch_url": "https://www.youtube.com/watch?v=Wi3HEIBKRNE",
@@ -776,6 +798,17 @@
   ],
   "channel_videos_en": [
     {
+      "title": "GPT-6.3 Astra × Unitree G1-D｜5指ロボットハンドがピンセットと箸で豆つかみに挑戦【Physical AI】",
+      "video_id": "Ihu1EDJUYHI",
+      "watch_url": "https://www.youtube.com/watch?v=Ihu1EDJUYHI",
+      "embed_url": "https://www.youtube.com/embed/Ihu1EDJUYHI",
+      "thumbnail_url": "https://i.ytimg.com/vi/Ihu1EDJUYHI/hqdefault.jpg",
+      "published_at": "2026-12-17T00:48:41+00:00",
+      "description": "5指ロボットハンドを使って、ピンセットと箸で豆をつまみ、別の皿に移すシミュレーションを作成しました。\n\nGPT-6.3 Astraによる画像認識・作業判断と、Pythonによるロボットの動作制御を組み合わせた、Physical AIの実証実験です。\n\n今回は、約10mmの豆を対象に、異なる配置や道具を使用して合計10粒の移送に挑戦しました。\n\n■ デモ内容\n\n00:00　オープニング\n00:06　ピンセットによる豆つかみ（3粒）\n00:37　ピンセットによる豆つかみ（4粒）\n01:19　箸による豆つかみ（3粒）\n01:46　実験結果\n\n■ 使用したロボットモデル・開発環境\n\n・ロボット：Unitree G1-D\n・5指ロボットハンド：Revo2\n・物理シミュレーター：MuJoCo\n・上位AI：GPT-6.3 Astra（Codex）\n・下位制御：Python、逆運動学、関節制御\n\n公開されているロボットモデルをベースに、5指ハンドを組み合わせたシミュレーション環境を構築しています。\n\n■ AIによる制御方法\n\n今回は、VLA（Vision-Language-Action）に相当する上位の判断機能をGPT-6.3 Astraに担当させ、具体的なロボットの動作をPythonで制御する構成を採用しました。\n1. カメラ画像を取得\n2. 画像処理によって豆の候補を抽出\n3. Astraが画像から次につまむ豆を選択\n4. Pythonが腕の軌道と指の動作を計算\n5. 豆をつまんで移送\n6. 最新の画像から次の対象や作業完了を判断\nAIは豆を1粒移送するごとに呼び出しており、動作中の細かな関節制御はプログラム側で行っています。\n\n■ ロボット独自の箸の持ち方\n\n今回の実験では、人間とはかなり異なる箸の持ち方を採用しています。\n\n片方の箸を手のひらと中指・薬指・小指側で支え、もう片方の箸を親指と人差し指で操作することで、箸先を開閉します。\n\nロボットハンドの関節構造や可動範囲を考慮し、安定して豆をつまめる持ち方を探索しました。\n\n2本の箸はそれぞれ独立した物理オブジェクトとしてモデル化しており、手や豆に固定せず、摩擦や接触力によって保持しています。\n\n繰り返し操作することで箸が手の中で少しずつずれる現象も発生するため、動作に補正を加えています。\n\n■ シミュレーションについて\n\n本動画は物理シミュレーションによる実験映像です。\n\n・ピンセットと箸はあらかじめ手に持たせた状態から開始\n・カメラ位置や作業領域は事前に校正\n・箸による実験は既知の3か所に豆を配置\n・AIの推論待ち時間は動画から省略\n・実機での動作は未検証\n\n今後は、実機に近いカメラ環境での三次元位置推定、視覚情報による動作補正、把持失敗の自動検知、AIによる復旧判断などにも取り組みたいと考えています。\n\n#PhysicalAI #フィジカルAI #ロボット #Unitree #G1D #Revo2 #GPT #Codex #MuJoCo #VLA #ロボットハンド #ヒューマノイド #生成AI",
+      "channel_url": "https://www.youtube.com/channel/UCoTf7wmTw8tvQ2Bl0qoXp1w",
+      "category_key": "robotics"
+    },
+    {
       "title": "ひらめきのトビラ #roblox #教育",
       "video_id": "Wi3HEIBKRNE",
       "watch_url": "https://www.youtube.com/watch?v=Wi3HEIBKRNE",
@@ -1121,6 +1154,17 @@
     }
   ],
   "videos": [
+    {
+      "title": "GPT-6.3 Astra × Unitree G1-D｜5指ロボットハンドがピンセットと箸で豆つかみに挑戦【Physical AI】",
+      "video_id": "Ihu1EDJUYHI",
+      "watch_url": "https://www.youtube.com/watch?v=Ihu1EDJUYHI",
+      "embed_url": "https://www.youtube.com/embed/Ihu1EDJUYHI",
+      "thumbnail_url": "https://i.ytimg.com/vi/Ihu1EDJUYHI/hqdefault.jpg",
+      "published_at": "2026-12-17T00:48:41+00:00",
+      "description": "5指ロボットハンドを使って、ピンセットと箸で豆をつまみ、別の皿に移すシミュレーションを作成しました。\n\nGPT-6.3 Astraによる画像認識・作業判断と、Pythonによるロボットの動作制御を組み合わせた、Physical AIの実証実験です。\n\n今回は、約10mmの豆を対象に、異なる配置や道具を使用して合計10粒の移送に挑戦しました。\n\n■ デモ内容\n\n00:00　オープニング\n00:06　ピンセットによる豆つかみ（3粒）\n00:37　ピンセットによる豆つかみ（4粒）\n01:19　箸による豆つかみ（3粒）\n01:46　実験結果\n\n■ 使用したロボットモデル・開発環境\n\n・ロボット：Unitree G1-D\n・5指ロボットハンド：Revo2\n・物理シミュレーター：MuJoCo\n・上位AI：GPT-6.3 Astra（Codex）\n・下位制御：Python、逆運動学、関節制御\n\n公開されているロボットモデルをベースに、5指ハンドを組み合わせたシミュレーション環境を構築しています。\n\n■ AIによる制御方法\n\n今回は、VLA（Vision-Language-Action）に相当する上位の判断機能をGPT-6.3 Astraに担当させ、具体的なロボットの動作をPythonで制御する構成を採用しました。\n1. カメラ画像を取得\n2. 画像処理によって豆の候補を抽出\n3. Astraが画像から次につまむ豆を選択\n4. Pythonが腕の軌道と指の動作を計算\n5. 豆をつまんで移送\n6. 最新の画像から次の対象や作業完了を判断\nAIは豆を1粒移送するごとに呼び出しており、動作中の細かな関節制御はプログラム側で行っています。\n\n■ ロボット独自の箸の持ち方\n\n今回の実験では、人間とはかなり異なる箸の持ち方を採用しています。\n\n片方の箸を手のひらと中指・薬指・小指側で支え、もう片方の箸を親指と人差し指で操作することで、箸先を開閉します。\n\nロボットハンドの関節構造や可動範囲を考慮し、安定して豆をつまめる持ち方を探索しました。\n\n2本の箸はそれぞれ独立した物理オブジェクトとしてモデル化しており、手や豆に固定せず、摩擦や接触力によって保持しています。\n\n繰り返し操作することで箸が手の中で少しずつずれる現象も発生するため、動作に補正を加えています。\n\n■ シミュレーションについて\n\n本動画は物理シミュレーションによる実験映像です。\n\n・ピンセットと箸はあらかじめ手に持たせた状態から開始\n・カメラ位置や作業領域は事前に校正\n・箸による実験は既知の3か所に豆を配置\n・AIの推論待ち時間は動画から省略\n・実機での動作は未検証\n\n今後は、実機に近いカメラ環境での三次元位置推定、視覚情報による動作補正、把持失敗の自動検知、AIによる復旧判断などにも取り組みたいと考えています。\n\n#PhysicalAI #フィジカルAI #ロボット #Unitree #G1D #Revo2 #GPT #Codex #MuJoCo #VLA #ロボットハンド #ヒューマノイド #生成AI",
+      "channel_url": "https://www.youtube.com/channel/UCoTf7wmTw8tvQ2Bl0qoXp1w",
+      "category_key": "robotics"
+    },
     {
       "title": "ひらめきのトビラ #roblox #教育",
       "video_id": "Wi3HEIBKRNE",
@@ -1490,6 +1534,17 @@
   ],
   "videos_ja": [
     {
+      "title": "GPT-6.3 Astra × Unitree G1-D｜5指ロボットハンドがピンセットと箸で豆つかみに挑戦【Physical AI】",
+      "video_id": "Ihu1EDJUYHI",
+      "watch_url": "https://www.youtube.com/watch?v=Ihu1EDJUYHI",
+      "embed_url": "https://www.youtube.com/embed/Ihu1EDJUYHI",
+      "thumbnail_url": "https://i.ytimg.com/vi/Ihu1EDJUYHI/hqdefault.jpg",
+      "published_at": "2026-12-17T00:48:41+00:00",
+      "description": "5指ロボットハンドを使って、ピンセットと箸で豆をつまみ、別の皿に移すシミュレーションを作成しました。\n\nGPT-6.3 Astraによる画像認識・作業判断と、Pythonによるロボットの動作制御を組み合わせた、Physical AIの実証実験です。\n\n今回は、約10mmの豆を対象に、異なる配置や道具を使用して合計10粒の移送に挑戦しました。\n\n■ デモ内容\n\n00:00　オープニング\n00:06　ピンセットによる豆つかみ（3粒）\n00:37　ピンセットによる豆つかみ（4粒）\n01:19　箸による豆つかみ（3粒）\n01:46　実験結果\n\n■ 使用したロボットモデル・開発環境\n\n・ロボット：Unitree G1-D\n・5指ロボットハンド：Revo2\n・物理シミュレーター：MuJoCo\n・上位AI：GPT-6.3 Astra（Codex）\n・下位制御：Python、逆運動学、関節制御\n\n公開されているロボットモデルをベースに、5指ハンドを組み合わせたシミュレーション環境を構築しています。\n\n■ AIによる制御方法\n\n今回は、VLA（Vision-Language-Action）に相当する上位の判断機能をGPT-6.3 Astraに担当させ、具体的なロボットの動作をPythonで制御する構成を採用しました。\n1. カメラ画像を取得\n2. 画像処理によって豆の候補を抽出\n3. Astraが画像から次につまむ豆を選択\n4. Pythonが腕の軌道と指の動作を計算\n5. 豆をつまんで移送\n6. 最新の画像から次の対象や作業完了を判断\nAIは豆を1粒移送するごとに呼び出しており、動作中の細かな関節制御はプログラム側で行っています。\n\n■ ロボット独自の箸の持ち方\n\n今回の実験では、人間とはかなり異なる箸の持ち方を採用しています。\n\n片方の箸を手のひらと中指・薬指・小指側で支え、もう片方の箸を親指と人差し指で操作することで、箸先を開閉します。\n\nロボットハンドの関節構造や可動範囲を考慮し、安定して豆をつまめる持ち方を探索しました。\n\n2本の箸はそれぞれ独立した物理オブジェクトとしてモデル化しており、手や豆に固定せず、摩擦や接触力によって保持しています。\n\n繰り返し操作することで箸が手の中で少しずつずれる現象も発生するため、動作に補正を加えています。\n\n■ シミュレーションについて\n\n本動画は物理シミュレーションによる実験映像です。\n\n・ピンセットと箸はあらかじめ手に持たせた状態から開始\n・カメラ位置や作業領域は事前に校正\n・箸による実験は既知の3か所に豆を配置\n・AIの推論待ち時間は動画から省略\n・実機での動作は未検証\n\n今後は、実機に近いカメラ環境での三次元位置推定、視覚情報による動作補正、把持失敗の自動検知、AIによる復旧判断などにも取り組みたいと考えています。\n\n#PhysicalAI #フィジカルAI #ロボット #Unitree #G1D #Revo2 #GPT #Codex #MuJoCo #VLA #ロボットハンド #ヒューマノイド #生成AI",
+      "channel_url": "https://www.youtube.com/channel/UCoTf7wmTw8tvQ2Bl0qoXp1w",
+      "category_key": "robotics"
+    },
+    {
       "title": "ひらめきのトビラ #roblox #教育",
       "video_id": "Wi3HEIBKRNE",
       "watch_url": "https://www.youtube.com/watch?v=Wi3HEIBKRNE",
@@ -1857,6 +1912,17 @@
     }
   ],
   "videos_en": [
+    {
+      "title": "GPT-6.3 Astra × Unitree G1-D｜5指ロボットハンドがピンセットと箸で豆つかみに挑戦【Physical AI】",
+      "video_id": "Ihu1EDJUYHI",
+      "watch_url": "https://www.youtube.com/watch?v=Ihu1EDJUYHI",
+      "embed_url": "https://www.youtube.com/embed/Ihu1EDJUYHI",
+      "thumbnail_url": "https://i.ytimg.com/vi/Ihu1EDJUYHI/hqdefault.jpg",
+      "published_at": "2026-12-17T00:48:41+00:00",
+      "description": "5指ロボットハンドを使って、ピンセットと箸で豆をつまみ、別の皿に移すシミュレーションを作成しました。\n\nGPT-6.3 Astraによる画像認識・作業判断と、Pythonによるロボットの動作制御を組み合わせた、Physical AIの実証実験です。\n\n今回は、約10mmの豆を対象に、異なる配置や道具を使用して合計10粒の移送に挑戦しました。\n\n■ デモ内容\n\n00:00　オープニング\n00:06　ピンセットによる豆つかみ（3粒）\n00:37　ピンセットによる豆つかみ（4粒）\n01:19　箸による豆つかみ（3粒）\n01:46　実験結果\n\n■ 使用したロボットモデル・開発環境\n\n・ロボット：Unitree G1-D\n・5指ロボットハンド：Revo2\n・物理シミュレーター：MuJoCo\n・上位AI：GPT-6.3 Astra（Codex）\n・下位制御：Python、逆運動学、関節制御\n\n公開されているロボットモデルをベースに、5指ハンドを組み合わせたシミュレーション環境を構築しています。\n\n■ AIによる制御方法\n\n今回は、VLA（Vision-Language-Action）に相当する上位の判断機能をGPT-6.3 Astraに担当させ、具体的なロボットの動作をPythonで制御する構成を採用しました。\n1. カメラ画像を取得\n2. 画像処理によって豆の候補を抽出\n3. Astraが画像から次につまむ豆を選択\n4. Pythonが腕の軌道と指の動作を計算\n5. 豆をつまんで移送\n6. 最新の画像から次の対象や作業完了を判断\nAIは豆を1粒移送するごとに呼び出しており、動作中の細かな関節制御はプログラム側で行っています。\n\n■ ロボット独自の箸の持ち方\n\n今回の実験では、人間とはかなり異なる箸の持ち方を採用しています。\n\n片方の箸を手のひらと中指・薬指・小指側で支え、もう片方の箸を親指と人差し指で操作することで、箸先を開閉します。\n\nロボットハンドの関節構造や可動範囲を考慮し、安定して豆をつまめる持ち方を探索しました。\n\n2本の箸はそれぞれ独立した物理オブジェクトとしてモデル化しており、手や豆に固定せず、摩擦や接触力によって保持しています。\n\n繰り返し操作することで箸が手の中で少しずつずれる現象も発生するため、動作に補正を加えています。\n\n■ シミュレーションについて\n\n本動画は物理シミュレーションによる実験映像です。\n\n・ピンセットと箸はあらかじめ手に持たせた状態から開始\n・カメラ位置や作業領域は事前に校正\n・箸による実験は既知の3か所に豆を配置\n・AIの推論待ち時間は動画から省略\n・実機での動作は未検証\n\n今後は、実機に近いカメラ環境での三次元位置推定、視覚情報による動作補正、把持失敗の自動検知、AIによる復旧判断などにも取り組みたいと考えています。\n\n#PhysicalAI #フィジカルAI #ロボット #Unitree #G1D #Revo2 #GPT #Codex #MuJoCo #VLA #ロボットハンド #ヒューマノイド #生成AI",
+      "channel_url": "https://www.youtube.com/channel/UCoTf7wmTw8tvQ2Bl0qoXp1w",
+      "category_key": "robotics"
+    },
     {
       "title": "ひらめきのトビラ #roblox #教育",
       "video_id": "Wi3HEIBKRNE",
